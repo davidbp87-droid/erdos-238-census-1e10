@@ -1,0 +1,14 @@
+recomputed checkpoint 1000 OK
+recomputed checkpoint 10000 OK
+recomputed checkpoint 100000 OK
+recomputed checkpoint 1000000 OK
+final block D 2 R 265 verified
+final block D 4 R 135 verified
+final block D 6 R 69 verified
+final block D 10 R 44 verified
+final block D 20 R 19 verified
+final block D 50 R 8 verified
+final block D 100 R 4 verified
+pi checkpoints OK
+negative controls OK
+VERIFY PASS

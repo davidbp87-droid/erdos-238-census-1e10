@@ -1,0 +1,18 @@
+== pilot 10^8 (R: 151 83 42 28 13 5 3) ==
+CKPT X=100000000 pi=5761455 D2:R=151,first=32822371,last=32825201,B=440313 D4:R=83,first=49613953,last=49615609,B=880570 D6:R=42,first=5949347,last=5950177,B=1649322 D10:R=28,first=44315203,last=44315959,B=2413518 D20:R=13,first=61501877,last=61502291,B=4048565 D50:R=5,first=31362371,last=31362613,B=5548212 D100:R=3,first=72546143,last=72546391,B=5755401
+== verifier ==
+recomputed checkpoint 1000 OK
+recomputed checkpoint 10000 OK
+recomputed checkpoint 100000 OK
+recomputed checkpoint 1000000 OK
+final block D 2 R 265 verified
+final block D 4 R 135 verified
+final block D 6 R 69 verified
+final block D 10 R 44 verified
+final block D 20 R 19 verified
+final block D 50 R 8 verified
+final block D 100 R 4 verified
+pi checkpoints OK
+negative controls OK
+VERIFY PASS
+RUN.SH OK
