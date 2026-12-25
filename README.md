@@ -1,4 +1,4 @@
-# Erdős Problem #238 — exact widely-spaced prime runs to 10^10 (partial)
+# Erdős Problem #238 — exact widely-spaced prime runs to 10^10 (correction: does not extend the known table)
 
 Erdős #238 asks: for every c1,c2>0 and all sufficiently large x, are there
 more than c1·log x consecutive primes ≤ x whose pairwise differences all
@@ -23,10 +23,13 @@ every fixed D.
 | 50 | 6 | 8 | 7,002,513,319 | 7,002,513,733 | 417,621,431 |
 | 100 | 3 | 4 | 1,284,352,451 | 1,284,352,781 | 452,456,497 |
 
-π(10^10) = 455,052,511 reproduced. This extends the exhaustive data
-through 10^9 in the Erdős Problem a Day working report on #238
-(26 July 2026), whose full R_D table and B_D(10^9) values our program
-reproduces exactly at every checkpoint ≤ 10^9.
+π(10^10) = 455,052,511 reproduced. **Correction (25 Dec 2026,
+reviewer):** an exact table to 10^12 was already submitted the day
+before ours (Erdős Problem a Day submission pj7tsv), so this census
+to 10^10 **does not extend** the known exact table; it is an
+independent reproduction. Our program also reproduces exactly the
+full R_D table and B_D(10^9) values of the Erdős Problem a Day working
+report on #238 (26 July 2026) at every checkpoint ≤ 10^9.
 
 | X | π(X) | R_2 | R_4 | R_6 | R_10 | R_20 | R_50 | R_100 |
 |---|---|---|---|---|---|---|---|---|
@@ -55,10 +58,10 @@ the 10^10 census and diffs the log.
 
 ## Novelty search (2026-12-24)
 
-erdosproblems.com/238 (open), Erdős Problem a Day #238 report/submissions,
-Zenodo/DataCite and web searches for December 2026 claims: theoretical
-small-c1 strengthenings found, no exact R_D census beyond 10^9 found.
-Dated search, not a priority proof.
+**Withdrawn.** The claim that no exact R_D census beyond 10^9 was
+found was wrong: submission pj7tsv, the day before ours, already gave
+the exact table to 10^12. Ours to 10^10 extends nothing and stands
+only as an independent reproduction.
 
 ## Authorship / AI disclosure
 
